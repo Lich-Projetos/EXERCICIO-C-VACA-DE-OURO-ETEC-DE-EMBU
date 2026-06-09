@@ -1,0 +1,8 @@
+C:\dev\laticinios vaca de ouro\laticinios vaca de ouro\obj\Debug\laticinios vaca de ouro.csprojResolveAssemblyReference.cache
+C:\dev\laticinios vaca de ouro\laticinios vaca de ouro\obj\Debug\laticinios_vaca_de_ouro.MainForm.resources
+C:\dev\laticinios vaca de ouro\laticinios vaca de ouro\obj\Debug\laticinios vaca de ouro.csproj.GenerateResource.Cache
+C:\dev\laticinios vaca de ouro\laticinios vaca de ouro\bin\Debug\laticinios vaca de ouro.exe.config
+C:\dev\laticinios vaca de ouro\laticinios vaca de ouro\bin\Debug\laticinios vaca de ouro.exe
+C:\dev\laticinios vaca de ouro\laticinios vaca de ouro\bin\Debug\laticinios vaca de ouro.pdb
+C:\dev\laticinios vaca de ouro\laticinios vaca de ouro\obj\Debug\laticinios vaca de ouro.exe
+C:\dev\laticinios vaca de ouro\laticinios vaca de ouro\obj\Debug\laticinios vaca de ouro.pdb
